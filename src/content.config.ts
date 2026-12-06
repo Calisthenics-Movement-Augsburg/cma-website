@@ -183,6 +183,14 @@ const homeTimetable = defineCollection({
 			})
 		),
 
+		waitlist: z
+			.object({
+				enabled: z.boolean().default(false),
+				title: z.string().optional(),
+				text: z.string().optional(),
+			})
+			.optional(),
+
 		cta: z.object({
 			label: z.string(),
 			href: z.string(),

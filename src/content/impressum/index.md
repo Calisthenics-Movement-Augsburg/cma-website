@@ -32,21 +32,16 @@ Leonie Pfeil, 2. Vorstand
 
 ## Kontakt
 
-E-Mail: [info@calisthenics-augsburg.de](mailto:info@calisthenics-augsburg.de)
+E-Mail: [info@calisthenics-augsburg.de](mailto:info@calisthenics-augsburg.de)  
+Kontaktformular: [calisthenics-augsburg.de/#contact](/#contact)
 
-## Verantwortlich für den Inhalt
+## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-Verantwortlich für den Inhalt dieser Webseite:  
-Calisthenics Movement Augsburg e.V.  
-vertreten durch den Vorstand
+Ivo Prahm  
+c/o Calisthenics Movement Augsburg e.V.  
+Riedinger Straße 26  
+86153 Augsburg
 
-
-## EU-Streitschlichtung
-
-Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung bereit:  
-[https://ec.europa.eu/consumers/odr/](https://ec.europa.eu/consumers/odr/)
-
-Unsere E-Mail-Adresse findest du oben im Impressum.
 
 ## Verbraucherstreitbeilegung
 

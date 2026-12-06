@@ -26,6 +26,11 @@ interface TimetableContent {
 	title: string;
 	intro?: string;
 	days: TimetableDay[];
+	waitlist?: {
+		enabled?: boolean;
+		title?: string;
+		text?: string;
+	};
 	cta: {
 		label: string;
 		href: string;
@@ -38,6 +43,7 @@ interface Props {
 }
 
 const { content, backgroundImage } = Astro.props;
+const waitlistActive = Boolean(content.waitlist?.enabled);
 ---
 
 <section id="trainings-timetable" class="relative isolate overflow-hidden py-20 md:py-28">
@@ -63,6 +69,15 @@ const { content, backgroundImage } = Astro.props;
 				)
 			}
 		</div>
+
+		{
+			waitlistActive && (content.waitlist?.title || content.waitlist?.text) && (
+				<div class="ml-waitlist mx-auto mt-8 max-w-3xl" role="status">
+					{content.waitlist?.title && <p class="ml-waitlist-title">{content.waitlist.title}</p>}
+					{content.waitlist?.text && <p class="ml-waitlist-text">{content.waitlist.text}</p>}
+				</div>
+			)
+		}
 
 		<div class="mt-10">
 			<div class="ml-timetable-cols">
@@ -97,11 +112,14 @@ const { content, backgroundImage } = Astro.props;
 										}
 
 										{
-											slot.note && (
-												<span class="ml-badge">
-													{slot.note}
-												</span>
-											)
+											slot.note &&
+												(waitlistActive || /warteliste/i.test(slot.note) ? (
+													<a class="ml-badge ml-badge-waitlist" href={content.cta.href}>
+														{slot.note}
+													</a>
+												) : (
+													<span class="ml-badge">{slot.note}</span>
+												))
 										}
 									</div>
 								))}
@@ -203,6 +221,51 @@ const { content, backgroundImage } = Astro.props;
 		font-weight: 700;
 	}
 
+	.ml-badge.ml-badge-waitlist {
+		background: rgba(245, 158, 11, 0.16);
+		color: #b45309;
+		text-decoration: none;
+		transition: background-color 0.15s ease;
+	}
+
+	.ml-badge.ml-badge-waitlist:hover {
+		background: rgba(245, 158, 11, 0.28);
+	}
+
+	.ml-waitlist {
+		border: 1px solid rgba(245, 158, 11, 0.45);
+		border-left-width: 4px;
+		background: rgba(255, 251, 235, 0.88);
+		border-radius: 0.75rem;
+		padding: 1rem 1.25rem;
+		text-align: left;
+	}
+
+	.ml-waitlist-title {
+		font-weight: 700;
+		color: #b45309;
+	}
+
+	.ml-waitlist-text {
+		margin-top: 0.35rem;
+		font-size: 0.95rem;
+		line-height: 1.6;
+		color: rgba(17, 24, 39, 0.85);
+	}
+
+	:global(.dark) .ml-waitlist {
+		background: rgba(245, 158, 11, 0.1);
+		border-color: rgba(252, 211, 77, 0.4);
+	}
+
+	:global(.dark) .ml-waitlist-title {
+		color: #fcd34d;
+	}
+
+	:global(.dark) .ml-waitlist-text {
+		color: rgba(255, 255, 255, 0.82);
+	}
+
 	:global(.dark) .ml-day-col {
 		background: rgba(255, 255, 255, 0.08);
 		border-color: rgba(255, 255, 255, 0.15);
@@ -224,6 +287,15 @@ const { content, backgroundImage } = Astro.props;
 	:global(.dark) .ml-badge {
 		background: rgba(134, 239, 172, 0.12);
 		color: #86efac;
+	}
+
+	:global(.dark) .ml-badge.ml-badge-waitlist {
+		background: rgba(252, 211, 77, 0.14);
+		color: #fcd34d;
+	}
+
+	:global(.dark) .ml-badge.ml-badge-waitlist:hover {
+		background: rgba(252, 211, 77, 0.24);
 	}
 
 	@media (min-width: 800px) {

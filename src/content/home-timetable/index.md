@@ -1,6 +1,6 @@
 ---
 title: Trainingszeiten
-intro: Unser Training ist ein offenes Calisthenics-Training für Kraft, Technik und Körperkontrolle. Je nach Einheit arbeiten wir an Basics wie Pull-ups, Push-ups und Core, aber auch an Skills wie Handstand, Muscle-up, Front Lever oder Human Flag. Neue Mitglieder und Interessierte sind willkommen — für ein Probetraining meldest du dich bitte vorher kurz bei uns.
+intro: Unser Training ist ein offenes Calisthenics-Training für Kraft, Technik und Körperkontrolle. Je nach Einheit arbeiten wir an Basics wie Pull-ups, Push-ups und Core, aber auch an Skills wie Handstand, Muscle-up, Front Lever oder Human Flag.
 days:
   - dateLabel: Montags
     weekday: monday
@@ -9,8 +9,7 @@ days:
         time: 18:30 - 20:15 Uhr
         trainer: Tobi, Chris oder Ivo
         description: Gemeinsames Training mit Fokus auf Grundlagen, Kraftaufbau, Technik und individuelle Skill-Arbeit.
-        note: Probetraining nach Absprache
-
+        note: Aktuell nur Warteliste
 
   - dateLabel: Dienstags
     weekday: tuesday
@@ -27,7 +26,7 @@ days:
         time: 18:30 - 20:15 Uhr
         trainer: Tobi, Chris oder Ivo
         description: Gemeinsames Training mit Fokus auf Grundlagen, Kraftaufbau, Technik und individuelle Skill-Arbeit.
-        note: Probetraining nach Absprache
+        note: Aktuell nur Warteliste
 
   - dateLabel: Donnerstags
     weekday: thursday
@@ -44,9 +43,14 @@ days:
         time: 18:30 - 20:15 Uhr
         trainer: Tobi, Chris oder Ivo
         description: Gemeinsames Training mit Fokus auf Grundlagen, Kraftaufbau, Technik und individuelle Skill-Arbeit.
-        note: Probetraining nach Absprache
+        note: Aktuell nur Warteliste
+
+waitlist:
+  enabled: true
+  title: Aktuell nur Warteliste
+  text: Aktuell sind wir leider sehr voll und können nur eine Warteliste anbieten. Wir arbeiten aber daran mehr Kapazitäten anbieten zu können. Trag dich über das Kontaktformular auf unsere Warteliste ein und schreib kurz was dich zum Cali gebracht hat. Sobald ein Platz frei wird, melden wir uns bei dir.
 
 cta:
-  label: Zum Probetraining
+  label: Auf die Warteliste
   href: "#contact"
 ---

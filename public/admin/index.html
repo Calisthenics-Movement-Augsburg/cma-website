@@ -3,9 +3,18 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="robots" content="noindex, nofollow" />
 		<title>CMA Admin</title>
+		<!-- Netlify Identity is only needed for the CMS login, so it is loaded here and not on public pages. -->
+		<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 	</head>
 	<body>
-		<script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+		<!-- Pinned version with Subresource Integrity. To update: change the version and recompute the hash
+		     (curl -sL <url> | openssl dgst -sha384 -binary | openssl base64 -A). -->
+		<script
+			src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"
+			integrity="sha384-MAdObDadoqoePDQvPhzv1agDE3KloGTIeks4xnidQUtcLLejonvqG0S6cAMuNa2D"
+			crossorigin="anonymous"
+		></script>
 	</body>
 </html>

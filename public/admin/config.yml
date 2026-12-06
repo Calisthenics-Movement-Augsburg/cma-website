@@ -1,5 +1,3 @@
-local_backend: true
-
 backend:
   name: git-gateway
   branch: main
@@ -296,6 +294,27 @@ collections:
                     name: "note"
                     widget: "string"
                     required: false
+
+          - label: "Warteliste"
+            name: "waitlist"
+            widget: "object"
+            required: false
+            hint: "Wenn aktiv, erscheint über den Trainingszeiten ein Hinweis und die Hinweis-Pillen werden orange und verlinken auf den Button-Link."
+            fields:
+              - label: "Warteliste aktiv"
+                name: "enabled"
+                widget: "boolean"
+                default: false
+
+              - label: "Überschrift"
+                name: "title"
+                widget: "string"
+                required: false
+
+              - label: "Erklärungstext"
+                name: "text"
+                widget: "text"
+                required: false
 
           - label: "CTA"
             name: "cta"

@@ -94,6 +94,10 @@ Wir setzen auf dieser Webseite keine Analyse-Tools wie Google Analytics und kein
 Technisch notwendige Verarbeitungen erfolgen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in der nutzerfreundlichen und technisch stabilen Bereitstellung unserer Webseite.
 
 
+Externe Inhalte von Drittanbietern (zum Beispiel Schriftarten, Bilder, Videos, Karten oder Skripte) werden auf den öffentlichen Seiten dieser Webseite nicht nachgeladen. Schriftarten, Bilder, Videos und die Standortkarte werden direkt von unserem Hosting-Anbieter ausgeliefert, sodass beim Besuch keine Daten an weitere Dritte wie Google übertragen werden.
+
+Ausnahme ist der passwortgeschützte Verwaltungsbereich unter /admin, der nur von Vereinsmitgliedern zur Pflege der Inhalte genutzt wird. Dort werden für die Anmeldung der Dienst Netlify Identity (Netlify, Inc.) sowie das Redaktionssystem Decap CMS über das Content Delivery Network unpkg.com geladen. Für normale Besucherinnen und Besucher der Webseite findet dies nicht statt.
+
 ## 10. Externe Links und Social Media
 
 Unsere Webseite kann Links zu externen Webseiten enthalten, zum Beispiel zu unserem Instagram-Profil. Wenn du einen solchen Link anklickst, verlässt du unsere Webseite. Für die Verarbeitung deiner Daten auf den verlinkten Seiten ist der jeweilige Anbieter verantwortlich.
@@ -143,4 +147,4 @@ Bitte beachte, dass die Datenübertragung im Internet Sicherheitslücken aufweis
 
 Wir behalten uns vor, diese Datenschutzerklärung anzupassen, wenn sich rechtliche Anforderungen, technische Funktionen dieser Webseite oder unsere Datenverarbeitung ändern.
 
-Stand: Juni 2026
+Stand: Dezember 2026

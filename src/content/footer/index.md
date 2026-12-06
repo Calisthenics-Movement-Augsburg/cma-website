@@ -13,7 +13,7 @@ address:
   email: info@calisthenics-augsburg.de
 
 legalNotice:
-  before: Vertreten durch den Vorstand. Vollständige Angaben gemäß §5 TMG findest du im
+  before: Vertreten durch den Vorstand. Vollständige Angaben gemäß § 5 DDG findest du im
   linkLabel: Impressum
   href: /impressum
   after: "."
