@@ -113,12 +113,14 @@ const waitlistActive = Boolean(content.waitlist?.enabled);
 
 										{
 											slot.note &&
-												(waitlistActive || /warteliste/i.test(slot.note) ? (
+												(/warteliste/i.test(slot.note) ? (
 													<a class="ml-badge ml-badge-waitlist" href={content.cta.href}>
 														{slot.note}
 													</a>
 												) : (
-													<span class="ml-badge">{slot.note}</span>
+													<a class="ml-badge" href={content.cta.href}>
+														{slot.note}
+													</a>
 												))
 										}
 									</div>

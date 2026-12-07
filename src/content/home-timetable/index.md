@@ -17,7 +17,8 @@ days:
       - title: Freies Static Training
         time: 17:00 - 20:00 Uhr
         trainer: Lenny, die Maus
-        description: Freies, nicht angeleitetes Training für selbstständige Skill- und Kraftarbeit. Jeder trainiert eigenverantwortlich an den eigenen Zielen.
+        description: Freies, nicht angeleitetes Training für Fortgeschrittene. Du solltest die Grundübungen sicher beherrschen und selbstständig an deinen Skills arbeiten können.
+        note: Plätze frei
 
   - dateLabel: Mittwochs
     weekday: wednesday
@@ -34,7 +35,8 @@ days:
       - title: Freies Static Training
         time: 17:00 - 20:00 Uhr
         trainer: Lennardo van de Leevar
-        description: Freies, nicht angeleitetes Training für selbstständige Skill- und Kraftarbeit. Jeder trainiert eigenverantwortlich an den eigenen Zielen.
+        description: Freies, nicht angeleitetes Training für Fortgeschrittene. Du solltest die Grundübungen sicher beherrschen und selbstständig an deinen Skills arbeiten können.
+        note: Plätze frei
 
   - dateLabel: Freitags
     weekday: friday
