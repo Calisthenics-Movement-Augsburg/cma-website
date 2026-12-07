@@ -2,13 +2,13 @@
 brand:
   title: CMA e.V.
   descriptionLines:
-    - Calisthenics Movement Augsburg e.V.
+    - CMA e.V.
     - Gemeinnütziger Sportverein für Calisthenics, Streetworkout und funktionelles Training in Augsburg.
 
 address:
   name: CMA e.V.
   lines:
-    - Riedinger Straße 26 
+    - Riedinger Straße 26
     - 86153, Augsburg
   email: info@calisthenics-augsburg.de
 

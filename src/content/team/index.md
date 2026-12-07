@@ -1,5 +1,5 @@
 ---
-layoutTitle: Team | Calisthenics Movement Augsburg
+layoutTitle: Team | Calisthenics Augsburg
 heroTitle: Team
 sectionTitle: Unser starkes Team
 members:
@@ -10,7 +10,7 @@ members:
   - name: Chris
     role: Coach & Trainer & Vater
     image: /vorstand/chris.webp
-    alt: Chris    
+    alt: Chris
   - name: Ivo
     role: 1. Vorsitzender
     image: /vorstand/ivo.webp
@@ -26,11 +26,11 @@ members:
   - name: Stefan
     role: Kassenwart
     image: /vorstand/stefan.webp
-    alt: Stefan 
+    alt: Stefan
   - name: Lenny
     role: Leiter freies Training
     image: /vorstand/lenny.webp
-    alt: Lenny          
+    alt: Lenny
 cta:
   label: Jetzt anmelden
   href: /#contact

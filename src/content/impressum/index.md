@@ -1,5 +1,5 @@
 ---
-layoutTitle: Impressum | Calisthenics Movement Augsburg
+layoutTitle: Impressum | Calisthenics Augsburg
 heroTitle: Impressum
 intro: Angaben gemäß § 5 DDG und verantwortlich für den Inhalt dieser Webseite.
 buttons:
@@ -13,8 +13,8 @@ buttons:
 
 ## Angaben gemäß § 5 DDG
 
-**Calisthenics Movement Augsburg e.V.**  
-Riedinger Straße 26 
+**CMA e.V.**  
+Riedinger Straße 26
 86153 Augsburg  
 Deutschland
 
@@ -29,7 +29,6 @@ Registernummer: VR 203162
 Ivo Prahm, 1. Vorstand  
 Leonie Pfeil, 2. Vorstand
 
-
 ## Kontakt
 
 E-Mail: [info@calisthenics-augsburg.de](mailto:info@calisthenics-augsburg.de)  
@@ -38,10 +37,9 @@ Kontaktformular: [calisthenics-augsburg.de/#contact](/#contact)
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
 Ivo Prahm  
-c/o Calisthenics Movement Augsburg e.V.  
+c/o CMA e.V.  
 Riedinger Straße 26  
 86153 Augsburg
-
 
 ## Verbraucherstreitbeilegung
 

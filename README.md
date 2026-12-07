@@ -1,6 +1,6 @@
 # CMA Webseite
 
-Website für **Calisthenics Movement Augsburg e.V.**
+Website für **CMA e.V.**
 
 Die Seite basiert auf **Astro** und ist als statische Website aufgebaut. Inhalte können perspektivisch über ein Git-basiertes CMS gepflegt werden.
 
@@ -8,9 +8,9 @@ Die Seite basiert auf **Astro** und ist als statische Website aufgebaut. Inhalte
 
 Installiere zuerst:
 
-* [Node.js](https://nodejs.org/) Version 20 oder neuer
-* npm, wird mit Node.js installiert
-* Git
+- [Node.js](https://nodejs.org/) Version 20 oder neuer
+- npm, wird mit Node.js installiert
+- Git
 
 Prüfe die Installation:
 
@@ -255,10 +255,10 @@ Die Website kann auf jedem Hosting-Anbieter deployed werden, der statische Seite
 
 Geeignet sind zum Beispiel:
 
-* Netlify
-* Vercel
-* Cloudflare Pages
-* eigener Webspace mit Upload des `dist/`-Ordners
+- Netlify
+- Vercel
+- Cloudflare Pages
+- eigener Webspace mit Upload des `dist/`-Ordners
 
 Für statisches Hosting wird nach dem Build nur der Inhalt dieses Ordners benötigt:
 
@@ -315,9 +315,9 @@ npm run dev
 
 Prüfe:
 
-* Liegt die Datei wirklich in `public/`?
-* Beginnt der Pfad im Code mit `/`?
-* Stimmen Groß-/Kleinschreibung und Dateiendung?
+- Liegt die Datei wirklich in `public/`?
+- Beginnt der Pfad im Code mit `/`?
+- Stimmen Groß-/Kleinschreibung und Dateiendung?
 
 Beispiel:
 
@@ -351,6 +351,6 @@ git push
 
 ## Lizenz
 
-Dieses Projekt ist für **Calisthenics Movement Augsburg e.V.** bestimmt.
+Dieses Projekt ist für **CMA e.V.** bestimmt.
 
 Eine Weiterverwendung außerhalb des Vereins sollte vorher abgestimmt werden.

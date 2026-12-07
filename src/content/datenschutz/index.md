@@ -1,5 +1,5 @@
 ---
-layoutTitle: Datenschutz | Calisthenics Movement Augsburg
+layoutTitle: Datenschutz | Calisthenics Augsburg
 heroTitle: Datenschutz
 intro: Hinweise zum Umgang mit personenbezogenen Daten auf dieser Webseite.
 buttons:
@@ -21,13 +21,12 @@ Personenbezogene Daten sind alle Informationen, mit denen du persönlich identif
 
 Verantwortlich für die Datenverarbeitung auf dieser Webseite ist:
 
-**Calisthenics Movement Augsburg e.V.**  
-Riedinger Straße 26 
+**CMA e.V.**  
+Riedinger Straße 26
 86153 Augsburg  
 Deutschland
 
 E-Mail: [info@calisthenics-augsburg.de](mailto:info@calisthenics-augsburg.de)
-
 
 ## 3. Allgemeine Hinweise zur Datenverarbeitung
 
@@ -70,7 +69,6 @@ Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, soweit di
 Weitere Informationen findest du in der Datenschutzerklärung von Netlify:  
 [https://www.netlify.com/privacy/](https://www.netlify.com/privacy/)
 
-
 ## 7. Downloads
 
 Auf unserer Webseite stellen wir Dokumente zum Download bereit, zum Beispiel Mitgliedsanträge, Satzung oder Formulare für ein Probetraining. Beim Abruf dieser Dateien können technisch erforderliche Zugriffsdaten verarbeitet werden, insbesondere IP-Adresse, Zeitpunkt des Abrufs und die abgerufene Datei.
@@ -92,7 +90,6 @@ Für Mitgliedschaftsdaten können zusätzliche Datenschutzinformationen im Mitgl
 Wir setzen auf dieser Webseite keine Analyse-Tools wie Google Analytics und keine Tracking-Cookies ein. Soweit technisch notwendige Speichermechanismen verwendet werden, dienen diese ausschließlich der Bereitstellung grundlegender Funktionen der Webseite, zum Beispiel der Darstellung im hellen oder dunklen Design.
 
 Technisch notwendige Verarbeitungen erfolgen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in der nutzerfreundlichen und technisch stabilen Bereitstellung unserer Webseite.
-
 
 Externe Inhalte von Drittanbietern (zum Beispiel Schriftarten, Bilder, Videos, Karten oder Skripte) werden auf den öffentlichen Seiten dieser Webseite nicht nachgeladen. Schriftarten, Bilder, Videos und die Standortkarte werden direkt von unserem Hosting-Anbieter ausgeliefert, sodass beim Besuch keine Daten an weitere Dritte wie Google übertragen werden.
 
